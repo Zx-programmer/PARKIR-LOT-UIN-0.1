@@ -26,7 +26,7 @@ Finding an available parking spot during peak academic hours at **UIN Syarif Hid
 
 Based on the current implementation, the system includes the following features:
 
-- **Interactive Parking Dashboard (`index_2.html`)** — Five-section web interface (`Overview`, `Campus Map`, `Parking Monitoring`, `Statistics`, and `About System`) displaying parking availability summaries for the Ciputat campus.
+- **Interactive Parking Dashboard (`index.html`)** — Five-section web interface (`Overview`, `Campus Map`, `Parking Monitoring`, `Statistics`, and `About System`) displaying parking availability summaries for the Ciputat campus.
 - **Interactive Campus Map** — Supports panning, zooming, and managing parking zone locations directly on the map.
 - **Parking Point Management** — Add, edit, and delete parking point markers on the campus map.
 - **YOLO11s Vehicle Detection (`detector_2.py`)** — Uses a single loaded `yolo11s.pt` model to analyze all configured video sources.
@@ -63,7 +63,7 @@ flowchart LR
         API["REST API Server\n(127.0.0.1:8000)"]
     end
 
-    subgraph Frontend["🖥️ Web Dashboard (index_2.html)"]
+    subgraph Frontend["🖥️ Web Dashboard (index.html)"]
         UI["Overview | Campus Map\nMonitoring | Statistics | About"]
     end
 
@@ -117,7 +117,7 @@ flowchart TD
 | **YOLO11s (`yolo11s.pt`)** | Pre-trained object detection model used to identify and count vehicles. |
 | **Ultralytics** | Python framework for loading the YOLO11s model and executing inference. |
 | **OpenCV (`cv2`)** | Reads video sources, seeks synchronized frames, and saves annotated output images. |
-| **HTML5, CSS3, JavaScript** | Powers the interactive web dashboard (`index_2.html`), campus map controls, and API communication. |
+| **HTML5, CSS3, JavaScript** | Powers the interactive web dashboard (`index.html`), campus map controls, and API communication. |
 | **Python HTTP Server** | Lightweight local backend serving static assets and JSON REST API endpoints. |
 | **JSON** | Structured storage for video source mappings (`videos.json`), parking point configs (`points.json`), and API payloads. |
 
@@ -131,7 +131,7 @@ flowchart TD
 PARKIR-LOT-UIN-0.1/
 ├── README.md            # Project documentation
 ├── detector_2.py        # YOLO11s vehicle detection & counting script
-├── index_2.html         # Web dashboard UI (Smart Parking UIN Jakarta)
+├── index.html         # Web dashboard UI (Smart Parking UIN Jakarta)
 ├── server.py            # (Supporting) Python HTTP backend & API server
 ├── requirements.txt     # (Supporting) Python dependencies list
 ├── yolo11s.pt           # (Required at runtime) Pre-trained YOLO11s weights
@@ -297,7 +297,7 @@ python detector_2.py
 3. **Visual Artifact** is written safely to `live/` using `.tmp.jpg` + `os.replace()`.
 4. **Telemetry Payload** (`{id, count, img}`) is sent via `POST /api/counts` to `server.py`.
 5. **Map Metadata** (`points.json`) is read/updated via `/api/points`.
-6. **UI Rendering** in `index_2.html` combines parking metadata, counts, and live annotated images.
+6. **UI Rendering** in `index.html` combines parking metadata, counts, and live annotated images.
 
 ---
 
