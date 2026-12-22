@@ -75,3 +75,16 @@ flowchart LR
     P <--> |"GET / POST /api/points"| API
     LIVE -. "Served to Dashboard" .-> UI
     API <--> |"GET /api/counts\nGET / POST /api/points\nPOST /api/video/{id}"| UI
+
+
+This project can only be run locally via your desktop. This project is only an illustration of the innovation from our group. We hope it can be developed further.
+
+We are assisted by AI in developing ideas and writing code.
+
+## Group S 
+- Muhammad Salman Ash Shubhi (1261450001)
+- Arvian Adnan Alim (1261450030)
+- Nadia Aqilah Hasnah (1261450011)
+- Bintang Apriansyah (1261450094)
+- Zikri Ridho (1261450100)
+- Alya Sirina Hamidah (1261450091)
