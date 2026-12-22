@@ -1,4 +1,4 @@
-# 🚗 PARKIR-LOT-UIN-0.1
+# PARKIR-LOT-UIN-0.1
 
 > **A Computer Vision and YOLO11s-based prototype for monitoring, detecting, and estimating parking availability across the UIN Syarif Hidayatullah Jakarta campus.**
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 📖 Project Overview
+## Project Overview
 
 Finding an available parking spot during peak academic hours at **UIN Syarif Hidayatullah Jakarta (Campus I – Ciputat)** can be time-consuming and inefficient, as manual monitoring does not scale well across multiple parking zones.
 
@@ -22,7 +22,7 @@ Finding an available parking spot during peak academic hours at **UIN Syarif Hid
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 Based on the current implementation, the system includes the following features:
 
@@ -38,7 +38,7 @@ Based on the current implementation, the system includes the following features:
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 The diagram below illustrates how the video sources, Computer Vision detector, Python HTTP backend, local storage, and web dashboard interact:
 
@@ -79,7 +79,7 @@ flowchart LR
 
 ---
 
-## 🔄 System Workflow
+## System Workflow
 
 ```mermaid
 flowchart TD
@@ -109,7 +109,7 @@ flowchart TD
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology | Role in Project |
 | :--- | :--- |
@@ -123,7 +123,7 @@ flowchart TD
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 > **Note:** Items marked *(supporting / required at runtime)* are referenced by the code and need to be prepared locally if not yet included in the repository.
 
@@ -143,7 +143,7 @@ PARKIR-LOT-UIN-0.1/
 
 ---
 
-## 🎯 Object Detection Mechanism
+## Object Detection Mechanism
 
 In `detector_2.py`, vehicle detection is configured with the following parameters:
 
@@ -158,7 +158,7 @@ In `detector_2.py`, vehicle detection is configured with the following parameter
 
 ---
 
-## 🔌 Backend & API Documentation
+## Backend & API Documentation
 
 The backend runs on `http://127.0.0.1:8000` and exposes the following endpoints:
 
@@ -222,7 +222,7 @@ curl [http://127.0.0.1:8000/api/points](http://127.0.0.1:8000/api/points)
 
 ---
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### Prerequisites
 - **Python 3.9+** installed on your system.
@@ -278,7 +278,7 @@ python detector_2.py
 
 ---
 
-## 🚦 Usage Guide
+## Usage Guide
 
 1. Open the dashboard at `http://127.0.0.1:8000`.
 2. Navigate through the five tabs:
@@ -290,7 +290,7 @@ python detector_2.py
 
 ---
 
-## 🔄 Data Flow
+## Data Flow
 
 1. **Video Input** (`videos.json` or `video/{pid}.mp4`) supplies frames to OpenCV in `detector_2.py`.
 2. **Inference Output** produces bounding boxes and vehicle counts for COCO classes `[2, 3, 5, 7]`.
@@ -301,7 +301,7 @@ python detector_2.py
 
 ---
 
-## 🚧 Current Development Status & Limitations
+## Current Development Status & Limitations
 
 - **Prototype / Demonstration Stage:** Designed for academic exploration and innovation illustration.
 - **No Live Campus CCTV Integration:** The system is **not** connected to UIN Jakarta's official CCTV infrastructure.
@@ -319,7 +319,7 @@ python detector_2.py
 
 ---
 
-## ⚠️ Note & Disclaimer
+## Note & Disclaimer
 
 - **Local Execution Only:** This prototype is currently designed to run locally on a desktop environment and is not yet deployed online or integrated with official campus systems.
 - **Proof of Concept:** This project serves as an illustrative innovation concept from our group, and we hope it can be further developed and scaled in the future.
@@ -328,7 +328,7 @@ python detector_2.py
 
 ---
 
-## 👥 Contributors — Group S
+## Contributors — Group S
 
 | Name | Student ID (NIM) |
 | :--- | :--- |
