@@ -1,4 +1,4 @@
-# 🚗 PARKIR-LOT-UIN-0.1
+# PARKIR-LOT-UIN-0.1
 
 > **A Computer Vision and YOLO11s-based prototype for monitoring, detecting, and estimating parking availability across the UIN Syarif Hidayatullah Jakarta campus.**
 
